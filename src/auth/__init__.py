@@ -1,0 +1,1 @@
+"""Autenticación de la plataforma."""

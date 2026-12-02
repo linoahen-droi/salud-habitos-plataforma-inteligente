@@ -1,0 +1,26 @@
+{
+  "admin": {
+    "usuario": "admin",
+    "nombre_completo": "Administrador Salud",
+    "correo": "admin@salud.edu",
+    "rol": "Administrador",
+    "salt": "208a5b6f2846a440bd6640c4bc44b32a",
+    "hash": "3984ab5431431582822f7c7c3c79af2380b69e40ad86ce0e23b5069d93d4c90b"
+  },
+  "estudiante": {
+    "usuario": "estudiante",
+    "nombre_completo": "Estudiante Demo",
+    "correo": "estudiante@salud.edu",
+    "rol": "Estudiante",
+    "salt": "e7043692c5486236fd40fa84e941a79f",
+    "hash": "ac0641e9faa1f1731bc2f43445875571222758f21372cf6deae0de0351bff2a4"
+  },
+  "docente": {
+    "usuario": "docente",
+    "nombre_completo": "Docente Evaluador",
+    "correo": "docente@salud.edu",
+    "rol": "Evaluador",
+    "salt": "dd4e10b9fd395f6df5621bccbeddaca3",
+    "hash": "12b9590459d14c8fc6641e9dc2d37d5b6bf26ef0d66e7716538311b0d0368928"
+  }
+}
